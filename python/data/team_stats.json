@@ -1,0 +1,2898 @@
+{
+  "EPL_2223": {
+    "Crystal Palace": {
+      "avgScored": 1.053,
+      "avgConceded": 1.289,
+      "avgShots": 11.184,
+      "avgShotsOnTarget": 3.886,
+      "gamesPlayed": 38
+    },
+    "Arsenal": {
+      "avgScored": 2.316,
+      "avgConceded": 1.132,
+      "avgShots": 15.605,
+      "avgShotsOnTarget": 5.459,
+      "gamesPlayed": 38
+    },
+    "Fulham": {
+      "avgScored": 1.447,
+      "avgConceded": 1.395,
+      "avgShots": 11.289,
+      "avgShotsOnTarget": 3.73,
+      "gamesPlayed": 38
+    },
+    "Liverpool": {
+      "avgScored": 1.974,
+      "avgConceded": 1.237,
+      "avgShots": 15.921,
+      "avgShotsOnTarget": 5.622,
+      "gamesPlayed": 38
+    },
+    "Bournemouth": {
+      "avgScored": 0.974,
+      "avgConceded": 1.868,
+      "avgShots": 9.342,
+      "avgShotsOnTarget": 3.5,
+      "gamesPlayed": 38
+    },
+    "Aston Villa": {
+      "avgScored": 1.342,
+      "avgConceded": 1.211,
+      "avgShots": 11.342,
+      "avgShotsOnTarget": 3.974,
+      "gamesPlayed": 38
+    },
+    "Leeds": {
+      "avgScored": 1.263,
+      "avgConceded": 2.053,
+      "avgShots": 12.237,
+      "avgShotsOnTarget": 3.816,
+      "gamesPlayed": 38
+    },
+    "Wolverhampton": {
+      "avgScored": 0.816,
+      "avgConceded": 1.526,
+      "avgShots": 10.868,
+      "avgShotsOnTarget": 3.289,
+      "gamesPlayed": 38
+    },
+    "Newcastle Utd": {
+      "avgScored": 1.789,
+      "avgConceded": 0.868,
+      "avgShots": 15.026,
+      "avgShotsOnTarget": 5.184,
+      "gamesPlayed": 38
+    },
+    "Nott'm Forest": {
+      "avgScored": 1.0,
+      "avgConceded": 1.789,
+      "avgShots": 9.684,
+      "avgShotsOnTarget": 3.25,
+      "gamesPlayed": 38
+    },
+    "Tottenham Hotspur": {
+      "avgScored": 1.842,
+      "avgConceded": 1.658,
+      "avgShots": 13.684,
+      "avgShotsOnTarget": 5.263,
+      "gamesPlayed": 38
+    },
+    "Southampton": {
+      "avgScored": 0.947,
+      "avgConceded": 1.921,
+      "avgShots": 10.974,
+      "avgShotsOnTarget": 3.838,
+      "gamesPlayed": 38
+    },
+    "Everton": {
+      "avgScored": 0.895,
+      "avgConceded": 1.5,
+      "avgShots": 11.289,
+      "avgShotsOnTarget": 4.0,
+      "gamesPlayed": 38
+    },
+    "Chelsea": {
+      "avgScored": 1.0,
+      "avgConceded": 1.237,
+      "avgShots": 12.737,
+      "avgShotsOnTarget": 4.158,
+      "gamesPlayed": 38
+    },
+    "Leicester": {
+      "avgScored": 1.342,
+      "avgConceded": 1.789,
+      "avgShots": 10.974,
+      "avgShotsOnTarget": 4.108,
+      "gamesPlayed": 38
+    },
+    "Brentford": {
+      "avgScored": 1.526,
+      "avgConceded": 1.211,
+      "avgShots": 10.447,
+      "avgShotsOnTarget": 4.263,
+      "gamesPlayed": 38
+    },
+    "Manchester United": {
+      "avgScored": 1.526,
+      "avgConceded": 1.132,
+      "avgShots": 15.579,
+      "avgShotsOnTarget": 5.568,
+      "gamesPlayed": 38
+    },
+    "Brighton": {
+      "avgScored": 1.895,
+      "avgConceded": 1.395,
+      "avgShots": 16.105,
+      "avgShotsOnTarget": 6.079,
+      "gamesPlayed": 38
+    },
+    "West Ham": {
+      "avgScored": 1.105,
+      "avgConceded": 1.447,
+      "avgShots": 12.474,
+      "avgShotsOnTarget": 3.816,
+      "gamesPlayed": 38
+    },
+    "Manchester City": {
+      "avgScored": 2.474,
+      "avgConceded": 0.868,
+      "avgShots": 15.868,
+      "avgShotsOnTarget": 5.811,
+      "gamesPlayed": 38
+    }
+  },
+  "BUNDESLIGA_2223": {
+    "Eintracht Frankfurt": {
+      "avgScored": 1.706,
+      "avgConceded": 1.529,
+      "avgShots": 12.029,
+      "avgShotsOnTarget": 4.485,
+      "gamesPlayed": 34
+    },
+    "Bayern München": {
+      "avgScored": 2.706,
+      "avgConceded": 1.118,
+      "avgShots": 18.618,
+      "avgShotsOnTarget": 7.618,
+      "gamesPlayed": 34
+    },
+    "Augsburg": {
+      "avgScored": 1.235,
+      "avgConceded": 1.853,
+      "avgShots": 10.618,
+      "avgShotsOnTarget": 3.294,
+      "gamesPlayed": 34
+    },
+    "Freiburg": {
+      "avgScored": 1.5,
+      "avgConceded": 1.294,
+      "avgShots": 12.353,
+      "avgShotsOnTarget": 5.294,
+      "gamesPlayed": 34
+    },
+    "Bochum": {
+      "avgScored": 1.176,
+      "avgConceded": 2.118,
+      "avgShots": 11.529,
+      "avgShotsOnTarget": 4.273,
+      "gamesPlayed": 34
+    },
+    "Mainz 05": {
+      "avgScored": 1.588,
+      "avgConceded": 1.618,
+      "avgShots": 12.294,
+      "avgShotsOnTarget": 4.735,
+      "gamesPlayed": 34
+    },
+    "M'gladbach": {
+      "avgScored": 1.529,
+      "avgConceded": 1.618,
+      "avgShots": 11.824,
+      "avgShotsOnTarget": 5.235,
+      "gamesPlayed": 34
+    },
+    "Hoffenheim": {
+      "avgScored": 1.412,
+      "avgConceded": 1.676,
+      "avgShots": 12.059,
+      "avgShotsOnTarget": 4.382,
+      "gamesPlayed": 34
+    },
+    "Union Berlin": {
+      "avgScored": 1.5,
+      "avgConceded": 1.118,
+      "avgShots": 11.206,
+      "avgShotsOnTarget": 3.735,
+      "gamesPlayed": 34
+    },
+    "Hertha": {
+      "avgScored": 1.235,
+      "avgConceded": 2.029,
+      "avgShots": 11.147,
+      "avgShotsOnTarget": 3.941,
+      "gamesPlayed": 34
+    },
+    "Wolfsburg": {
+      "avgScored": 1.676,
+      "avgConceded": 1.412,
+      "avgShots": 11.794,
+      "avgShotsOnTarget": 4.485,
+      "gamesPlayed": 34
+    },
+    "Werder Bremen": {
+      "avgScored": 1.5,
+      "avgConceded": 1.882,
+      "avgShots": 10.441,
+      "avgShotsOnTarget": 4.235,
+      "gamesPlayed": 34
+    },
+    "Borussia Dortmund": {
+      "avgScored": 2.441,
+      "avgConceded": 1.294,
+      "avgShots": 16.529,
+      "avgShotsOnTarget": 6.853,
+      "gamesPlayed": 34
+    },
+    "Bayer Leverkusen": {
+      "avgScored": 1.676,
+      "avgConceded": 1.441,
+      "avgShots": 12.588,
+      "avgShotsOnTarget": 5.118,
+      "gamesPlayed": 34
+    },
+    "Stuttgart": {
+      "avgScored": 1.324,
+      "avgConceded": 1.676,
+      "avgShots": 13.5,
+      "avgShotsOnTarget": 4.412,
+      "gamesPlayed": 34
+    },
+    "RB Leipzig": {
+      "avgScored": 1.882,
+      "avgConceded": 1.206,
+      "avgShots": 14.882,
+      "avgShotsOnTarget": 5.97,
+      "gamesPlayed": 34
+    },
+    "FC Koln": {
+      "avgScored": 1.441,
+      "avgConceded": 1.588,
+      "avgShots": 12.088,
+      "avgShotsOnTarget": 4.875,
+      "gamesPlayed": 34
+    },
+    "Schalke 04": {
+      "avgScored": 1.029,
+      "avgConceded": 2.088,
+      "avgShots": 12.088,
+      "avgShotsOnTarget": 3.882,
+      "gamesPlayed": 34
+    }
+  },
+  "SERIEA_2223": {
+    "Milan": {
+      "avgScored": 1.684,
+      "avgConceded": 1.132,
+      "avgShots": 14.5,
+      "avgShotsOnTarget": 4.921,
+      "gamesPlayed": 38
+    },
+    "Udinese": {
+      "avgScored": 1.237,
+      "avgConceded": 1.263,
+      "avgShots": 13.316,
+      "avgShotsOnTarget": 4.0,
+      "gamesPlayed": 38
+    },
+    "Sampdoria": {
+      "avgScored": 0.632,
+      "avgConceded": 1.868,
+      "avgShots": 9.974,
+      "avgShotsOnTarget": 3.216,
+      "gamesPlayed": 38
+    },
+    "Atalanta": {
+      "avgScored": 1.737,
+      "avgConceded": 1.263,
+      "avgShots": 13.553,
+      "avgShotsOnTarget": 4.784,
+      "gamesPlayed": 38
+    },
+    "Lecce": {
+      "avgScored": 0.868,
+      "avgConceded": 1.211,
+      "avgShots": 11.079,
+      "avgShotsOnTarget": 3.111,
+      "gamesPlayed": 38
+    },
+    "Inter Milan": {
+      "avgScored": 1.868,
+      "avgConceded": 1.105,
+      "avgShots": 16.526,
+      "avgShotsOnTarget": 5.316,
+      "gamesPlayed": 38
+    },
+    "Monza": {
+      "avgScored": 1.263,
+      "avgConceded": 1.368,
+      "avgShots": 10.816,
+      "avgShotsOnTarget": 3.763,
+      "gamesPlayed": 38
+    },
+    "Torino": {
+      "avgScored": 1.105,
+      "avgConceded": 1.079,
+      "avgShots": 11.816,
+      "avgShotsOnTarget": 3.865,
+      "gamesPlayed": 38
+    },
+    "Fiorentina": {
+      "avgScored": 1.395,
+      "avgConceded": 1.132,
+      "avgShots": 15.816,
+      "avgShotsOnTarget": 4.816,
+      "gamesPlayed": 38
+    },
+    "Cremonese": {
+      "avgScored": 0.947,
+      "avgConceded": 1.816,
+      "avgShots": 12.211,
+      "avgShotsOnTarget": 3.541,
+      "gamesPlayed": 38
+    },
+    "Lazio": {
+      "avgScored": 1.579,
+      "avgConceded": 0.789,
+      "avgShots": 11.526,
+      "avgShotsOnTarget": 4.459,
+      "gamesPlayed": 38
+    },
+    "Bologna": {
+      "avgScored": 1.395,
+      "avgConceded": 1.289,
+      "avgShots": 12.816,
+      "avgShotsOnTarget": 4.079,
+      "gamesPlayed": 38
+    },
+    "Salernitana": {
+      "avgScored": 1.263,
+      "avgConceded": 1.632,
+      "avgShots": 10.105,
+      "avgShotsOnTarget": 3.105,
+      "gamesPlayed": 38
+    },
+    "Roma": {
+      "avgScored": 1.316,
+      "avgConceded": 1.0,
+      "avgShots": 13.053,
+      "avgShotsOnTarget": 4.556,
+      "gamesPlayed": 38
+    },
+    "Spezia": {
+      "avgScored": 0.816,
+      "avgConceded": 1.632,
+      "avgShots": 11.053,
+      "avgShotsOnTarget": 3.351,
+      "gamesPlayed": 38
+    },
+    "Empoli": {
+      "avgScored": 0.974,
+      "avgConceded": 1.289,
+      "avgShots": 11.789,
+      "avgShotsOnTarget": 3.447,
+      "gamesPlayed": 38
+    },
+    "Verona": {
+      "avgScored": 0.816,
+      "avgConceded": 1.553,
+      "avgShots": 10.895,
+      "avgShotsOnTarget": 3.158,
+      "gamesPlayed": 38
+    },
+    "Napoli": {
+      "avgScored": 2.026,
+      "avgConceded": 0.737,
+      "avgShots": 16.132,
+      "avgShotsOnTarget": 5.892,
+      "gamesPlayed": 38
+    },
+    "Juventus": {
+      "avgScored": 1.474,
+      "avgConceded": 0.868,
+      "avgShots": 14.053,
+      "avgShotsOnTarget": 4.649,
+      "gamesPlayed": 38
+    },
+    "Sassuolo": {
+      "avgScored": 1.237,
+      "avgConceded": 1.605,
+      "avgShots": 12.816,
+      "avgShotsOnTarget": 4.444,
+      "gamesPlayed": 38
+    }
+  },
+  "LALIGA_2223": {
+    "Osasuna": {
+      "avgScored": 0.974,
+      "avgConceded": 1.105,
+      "avgShots": 11.737,
+      "avgShotsOnTarget": 3.632,
+      "gamesPlayed": 38
+    },
+    "Sevilla": {
+      "avgScored": 1.237,
+      "avgConceded": 1.421,
+      "avgShots": 12.316,
+      "avgShotsOnTarget": 3.895,
+      "gamesPlayed": 38
+    },
+    "Celta": {
+      "avgScored": 1.132,
+      "avgConceded": 1.395,
+      "avgShots": 12.5,
+      "avgShotsOnTarget": 4.316,
+      "gamesPlayed": 38
+    },
+    "Espanol": {
+      "avgScored": 1.368,
+      "avgConceded": 1.816,
+      "avgShots": 11.079,
+      "avgShotsOnTarget": 4.132,
+      "gamesPlayed": 38
+    },
+    "Valladolid": {
+      "avgScored": 0.868,
+      "avgConceded": 1.658,
+      "avgShots": 11.737,
+      "avgShotsOnTarget": 3.919,
+      "gamesPlayed": 38
+    },
+    "Villarreal": {
+      "avgScored": 1.553,
+      "avgConceded": 1.053,
+      "avgShots": 13.289,
+      "avgShotsOnTarget": 5.135,
+      "gamesPlayed": 38
+    },
+    "Barcelona": {
+      "avgScored": 1.842,
+      "avgConceded": 0.526,
+      "avgShots": 15.105,
+      "avgShotsOnTarget": 5.081,
+      "gamesPlayed": 38
+    },
+    "Vallecano": {
+      "avgScored": 1.184,
+      "avgConceded": 1.395,
+      "avgShots": 13.579,
+      "avgShotsOnTarget": 4.189,
+      "gamesPlayed": 38
+    },
+    "Cadiz": {
+      "avgScored": 0.789,
+      "avgConceded": 1.395,
+      "avgShots": 10.395,
+      "avgShotsOnTarget": 3.135,
+      "gamesPlayed": 38
+    },
+    "Real Sociedad": {
+      "avgScored": 1.342,
+      "avgConceded": 0.921,
+      "avgShots": 12.342,
+      "avgShotsOnTarget": 4.737,
+      "gamesPlayed": 38
+    },
+    "Valencia": {
+      "avgScored": 1.105,
+      "avgConceded": 1.184,
+      "avgShots": 12.816,
+      "avgShotsOnTarget": 3.921,
+      "gamesPlayed": 38
+    },
+    "Girona": {
+      "avgScored": 1.526,
+      "avgConceded": 1.447,
+      "avgShots": 11.974,
+      "avgShotsOnTarget": 4.474,
+      "gamesPlayed": 38
+    },
+    "Almeria": {
+      "avgScored": 1.289,
+      "avgConceded": 1.711,
+      "avgShots": 11.579,
+      "avgShotsOnTarget": 4.27,
+      "gamesPlayed": 38
+    },
+    "Real Madrid": {
+      "avgScored": 1.974,
+      "avgConceded": 0.947,
+      "avgShots": 17.026,
+      "avgShotsOnTarget": 5.895,
+      "gamesPlayed": 38
+    },
+    "Athletic Bilbao": {
+      "avgScored": 1.237,
+      "avgConceded": 1.132,
+      "avgShots": 14.447,
+      "avgShotsOnTarget": 4.526,
+      "gamesPlayed": 38
+    },
+    "Mallorca": {
+      "avgScored": 0.974,
+      "avgConceded": 1.132,
+      "avgShots": 8.632,
+      "avgShotsOnTarget": 2.973,
+      "gamesPlayed": 38
+    },
+    "Getafe": {
+      "avgScored": 0.895,
+      "avgConceded": 1.184,
+      "avgShots": 9.789,
+      "avgShotsOnTarget": 3.472,
+      "gamesPlayed": 38
+    },
+    "Atlético Madrid": {
+      "avgScored": 1.842,
+      "avgConceded": 0.868,
+      "avgShots": 14.158,
+      "avgShotsOnTarget": 5.27,
+      "gamesPlayed": 38
+    },
+    "Real Betis": {
+      "avgScored": 1.211,
+      "avgConceded": 1.079,
+      "avgShots": 11.0,
+      "avgShotsOnTarget": 3.974,
+      "gamesPlayed": 38
+    },
+    "Elche": {
+      "avgScored": 0.789,
+      "avgConceded": 1.763,
+      "avgShots": 10.737,
+      "avgShotsOnTarget": 3.421,
+      "gamesPlayed": 38
+    }
+  },
+  "UCL_2223": {
+    "Manchester City": {
+      "avgScored": 1.0,
+      "avgConceded": 1.067,
+      "avgShots": 11.467,
+      "avgShotsOnTarget": 4.4,
+      "gamesPlayed": 15
+    },
+    "Real Madrid": {
+      "avgScored": 1.0,
+      "avgConceded": 0.933,
+      "avgShots": 12.467,
+      "avgShotsOnTarget": 3.733,
+      "gamesPlayed": 15
+    },
+    "Bayern München": {
+      "avgScored": 1.267,
+      "avgConceded": 1.0,
+      "avgShots": 11.2,
+      "avgShotsOnTarget": 4.733,
+      "gamesPlayed": 15
+    },
+    "Inter Milan": {
+      "avgScored": 1.267,
+      "avgConceded": 1.0,
+      "avgShots": 11.0,
+      "avgShotsOnTarget": 4.6,
+      "gamesPlayed": 15
+    },
+    "AC Milan": {
+      "avgScored": 0.8,
+      "avgConceded": 0.733,
+      "avgShots": 9.667,
+      "avgShotsOnTarget": 3.333,
+      "gamesPlayed": 15
+    },
+    "Benfica": {
+      "avgScored": 1.733,
+      "avgConceded": 1.0,
+      "avgShots": 11.2,
+      "avgShotsOnTarget": 3.867,
+      "gamesPlayed": 15
+    },
+    "PSG": {
+      "avgScored": 0.6,
+      "avgConceded": 1.067,
+      "avgShots": 11.133,
+      "avgShotsOnTarget": 3.867,
+      "gamesPlayed": 15
+    },
+    "Napoli": {
+      "avgScored": 1.067,
+      "avgConceded": 0.933,
+      "avgShots": 12.4,
+      "avgShotsOnTarget": 3.2,
+      "gamesPlayed": 15
+    },
+    "Chelsea": {
+      "avgScored": 0.733,
+      "avgConceded": 1.267,
+      "avgShots": 12.933,
+      "avgShotsOnTarget": 3.8,
+      "gamesPlayed": 15
+    },
+    "Porto": {
+      "avgScored": 1.4,
+      "avgConceded": 0.667,
+      "avgShots": 11.133,
+      "avgShotsOnTarget": 4.467,
+      "gamesPlayed": 15
+    },
+    "Atlético Madrid": {
+      "avgScored": 0.667,
+      "avgConceded": 1.267,
+      "avgShots": 9.667,
+      "avgShotsOnTarget": 3.333,
+      "gamesPlayed": 15
+    },
+    "Club Brugge": {
+      "avgScored": 1.133,
+      "avgConceded": 0.733,
+      "avgShots": 8.467,
+      "avgShotsOnTarget": 3.467,
+      "gamesPlayed": 15
+    },
+    "Eintracht Frankfurt": {
+      "avgScored": 0.533,
+      "avgConceded": 1.2,
+      "avgShots": 10.733,
+      "avgShotsOnTarget": 3.733,
+      "gamesPlayed": 15
+    },
+    "Tottenham Hotspur": {
+      "avgScored": 0.867,
+      "avgConceded": 1.0,
+      "avgShots": 10.4,
+      "avgShotsOnTarget": 3.267,
+      "gamesPlayed": 15
+    },
+    "Liverpool": {
+      "avgScored": 0.867,
+      "avgConceded": 1.0,
+      "avgShots": 9.867,
+      "avgShotsOnTarget": 3.133,
+      "gamesPlayed": 15
+    },
+    "Marseille": {
+      "avgScored": 0.8,
+      "avgConceded": 0.867,
+      "avgShots": 10.533,
+      "avgShotsOnTarget": 3.2,
+      "gamesPlayed": 15
+    }
+  },
+  "EPL_2324": {
+    "Burnley": {
+      "avgScored": 1.079,
+      "avgConceded": 2.053,
+      "avgShots": 11.395,
+      "avgShotsOnTarget": 3.944,
+      "gamesPlayed": 38
+    },
+    "Manchester City": {
+      "avgScored": 2.526,
+      "avgConceded": 0.895,
+      "avgShots": 18.158,
+      "avgShotsOnTarget": 7.316,
+      "gamesPlayed": 38
+    },
+    "Arsenal": {
+      "avgScored": 2.395,
+      "avgConceded": 0.763,
+      "avgShots": 17.289,
+      "avgShotsOnTarget": 5.833,
+      "gamesPlayed": 38
+    },
+    "Nott'm Forest": {
+      "avgScored": 1.289,
+      "avgConceded": 1.763,
+      "avgShots": 11.868,
+      "avgShotsOnTarget": 3.895,
+      "gamesPlayed": 38
+    },
+    "Bournemouth": {
+      "avgScored": 1.421,
+      "avgConceded": 1.763,
+      "avgShots": 14.263,
+      "avgShotsOnTarget": 4.868,
+      "gamesPlayed": 38
+    },
+    "West Ham": {
+      "avgScored": 1.579,
+      "avgConceded": 1.947,
+      "avgShots": 11.842,
+      "avgShotsOnTarget": 3.947,
+      "gamesPlayed": 38
+    },
+    "Brighton": {
+      "avgScored": 1.447,
+      "avgConceded": 1.632,
+      "avgShots": 14.789,
+      "avgShotsOnTarget": 5.474,
+      "gamesPlayed": 38
+    },
+    "Luton": {
+      "avgScored": 1.368,
+      "avgConceded": 2.237,
+      "avgShots": 11.342,
+      "avgShotsOnTarget": 3.711,
+      "gamesPlayed": 38
+    },
+    "Everton": {
+      "avgScored": 1.053,
+      "avgConceded": 1.342,
+      "avgShots": 13.342,
+      "avgShotsOnTarget": 4.263,
+      "gamesPlayed": 38
+    },
+    "Fulham": {
+      "avgScored": 1.447,
+      "avgConceded": 1.605,
+      "avgShots": 13.158,
+      "avgShotsOnTarget": 4.684,
+      "gamesPlayed": 38
+    },
+    "Sheffield United": {
+      "avgScored": 0.921,
+      "avgConceded": 2.737,
+      "avgShots": 9.684,
+      "avgShotsOnTarget": 3.486,
+      "gamesPlayed": 38
+    },
+    "Crystal Palace": {
+      "avgScored": 1.5,
+      "avgConceded": 1.526,
+      "avgShots": 12.0,
+      "avgShotsOnTarget": 4.447,
+      "gamesPlayed": 38
+    },
+    "Newcastle Utd": {
+      "avgScored": 2.237,
+      "avgConceded": 1.632,
+      "avgShots": 14.5,
+      "avgShotsOnTarget": 5.605,
+      "gamesPlayed": 38
+    },
+    "Aston Villa": {
+      "avgScored": 2.0,
+      "avgConceded": 1.605,
+      "avgShots": 13.526,
+      "avgShotsOnTarget": 5.0,
+      "gamesPlayed": 38
+    },
+    "Brentford": {
+      "avgScored": 1.474,
+      "avgConceded": 1.711,
+      "avgShots": 12.447,
+      "avgShotsOnTarget": 4.526,
+      "gamesPlayed": 38
+    },
+    "Tottenham Hotspur": {
+      "avgScored": 1.947,
+      "avgConceded": 1.605,
+      "avgShots": 15.316,
+      "avgShotsOnTarget": 5.632,
+      "gamesPlayed": 38
+    },
+    "Chelsea": {
+      "avgScored": 2.026,
+      "avgConceded": 1.658,
+      "avgShots": 14.421,
+      "avgShotsOnTarget": 5.658,
+      "gamesPlayed": 38
+    },
+    "Liverpool": {
+      "avgScored": 2.263,
+      "avgConceded": 1.079,
+      "avgShots": 20.789,
+      "avgShotsOnTarget": 7.216,
+      "gamesPlayed": 38
+    },
+    "Manchester United": {
+      "avgScored": 1.5,
+      "avgConceded": 1.526,
+      "avgShots": 14.474,
+      "avgShotsOnTarget": 5.079,
+      "gamesPlayed": 38
+    },
+    "Wolverhampton": {
+      "avgScored": 1.316,
+      "avgConceded": 1.711,
+      "avgShots": 11.237,
+      "avgShotsOnTarget": 4.184,
+      "gamesPlayed": 38
+    }
+  },
+  "BUNDESLIGA_2324": {
+    "Werder Bremen": {
+      "avgScored": 1.412,
+      "avgConceded": 1.588,
+      "avgShots": 11.735,
+      "avgShotsOnTarget": 4.029,
+      "gamesPlayed": 34
+    },
+    "Bayern München": {
+      "avgScored": 2.765,
+      "avgConceded": 1.324,
+      "avgShots": 18.441,
+      "avgShotsOnTarget": 7.324,
+      "gamesPlayed": 34
+    },
+    "Augsburg": {
+      "avgScored": 1.471,
+      "avgConceded": 1.765,
+      "avgShots": 12.735,
+      "avgShotsOnTarget": 4.242,
+      "gamesPlayed": 34
+    },
+    "M'gladbach": {
+      "avgScored": 1.647,
+      "avgConceded": 1.971,
+      "avgShots": 13.088,
+      "avgShotsOnTarget": 4.676,
+      "gamesPlayed": 34
+    },
+    "Hoffenheim": {
+      "avgScored": 1.941,
+      "avgConceded": 1.941,
+      "avgShots": 13.618,
+      "avgShotsOnTarget": 5.147,
+      "gamesPlayed": 34
+    },
+    "Freiburg": {
+      "avgScored": 1.324,
+      "avgConceded": 1.706,
+      "avgShots": 11.618,
+      "avgShotsOnTarget": 4.176,
+      "gamesPlayed": 34
+    },
+    "Bayer Leverkusen": {
+      "avgScored": 2.618,
+      "avgConceded": 0.706,
+      "avgShots": 18.029,
+      "avgShotsOnTarget": 7.097,
+      "gamesPlayed": 34
+    },
+    "RB Leipzig": {
+      "avgScored": 2.265,
+      "avgConceded": 1.147,
+      "avgShots": 15.647,
+      "avgShotsOnTarget": 6.588,
+      "gamesPlayed": 34
+    },
+    "Stuttgart": {
+      "avgScored": 2.294,
+      "avgConceded": 1.147,
+      "avgShots": 15.382,
+      "avgShotsOnTarget": 6.441,
+      "gamesPlayed": 34
+    },
+    "Bochum": {
+      "avgScored": 1.235,
+      "avgConceded": 2.176,
+      "avgShots": 14.794,
+      "avgShotsOnTarget": 4.939,
+      "gamesPlayed": 34
+    },
+    "Wolfsburg": {
+      "avgScored": 1.206,
+      "avgConceded": 1.647,
+      "avgShots": 11.971,
+      "avgShotsOnTarget": 4.647,
+      "gamesPlayed": 34
+    },
+    "Heidenheim": {
+      "avgScored": 1.471,
+      "avgConceded": 1.618,
+      "avgShots": 11.353,
+      "avgShotsOnTarget": 3.606,
+      "gamesPlayed": 34
+    },
+    "Borussia Dortmund": {
+      "avgScored": 2.0,
+      "avgConceded": 1.265,
+      "avgShots": 14.559,
+      "avgShotsOnTarget": 5.667,
+      "gamesPlayed": 34
+    },
+    "FC Koln": {
+      "avgScored": 0.824,
+      "avgConceded": 1.765,
+      "avgShots": 12.559,
+      "avgShotsOnTarget": 4.576,
+      "gamesPlayed": 34
+    },
+    "Union Berlin": {
+      "avgScored": 0.971,
+      "avgConceded": 1.706,
+      "avgShots": 11.882,
+      "avgShotsOnTarget": 4.235,
+      "gamesPlayed": 34
+    },
+    "Mainz 05": {
+      "avgScored": 1.147,
+      "avgConceded": 1.5,
+      "avgShots": 13.824,
+      "avgShotsOnTarget": 4.441,
+      "gamesPlayed": 34
+    },
+    "Eintracht Frankfurt": {
+      "avgScored": 1.5,
+      "avgConceded": 1.471,
+      "avgShots": 11.559,
+      "avgShotsOnTarget": 4.382,
+      "gamesPlayed": 34
+    },
+    "Darmstadt": {
+      "avgScored": 0.882,
+      "avgConceded": 2.529,
+      "avgShots": 11.824,
+      "avgShotsOnTarget": 3.412,
+      "gamesPlayed": 34
+    }
+  },
+  "SERIEA_2324": {
+    "Empoli": {
+      "avgScored": 0.763,
+      "avgConceded": 1.421,
+      "avgShots": 11.026,
+      "avgShotsOnTarget": 3.216,
+      "gamesPlayed": 38
+    },
+    "Verona": {
+      "avgScored": 1.0,
+      "avgConceded": 1.342,
+      "avgShots": 11.658,
+      "avgShotsOnTarget": 4.081,
+      "gamesPlayed": 38
+    },
+    "Frosinone": {
+      "avgScored": 1.158,
+      "avgConceded": 1.816,
+      "avgShots": 12.421,
+      "avgShotsOnTarget": 4.237,
+      "gamesPlayed": 38
+    },
+    "Napoli": {
+      "avgScored": 1.447,
+      "avgConceded": 1.263,
+      "avgShots": 17.105,
+      "avgShotsOnTarget": 5.474,
+      "gamesPlayed": 38
+    },
+    "Genoa": {
+      "avgScored": 1.184,
+      "avgConceded": 1.184,
+      "avgShots": 10.553,
+      "avgShotsOnTarget": 3.342,
+      "gamesPlayed": 38
+    },
+    "Fiorentina": {
+      "avgScored": 1.605,
+      "avgConceded": 1.211,
+      "avgShots": 13.684,
+      "avgShotsOnTarget": 4.763,
+      "gamesPlayed": 38
+    },
+    "Inter Milan": {
+      "avgScored": 2.342,
+      "avgConceded": 0.579,
+      "avgShots": 15.579,
+      "avgShotsOnTarget": 5.579,
+      "gamesPlayed": 38
+    },
+    "Monza": {
+      "avgScored": 1.026,
+      "avgConceded": 1.342,
+      "avgShots": 12.026,
+      "avgShotsOnTarget": 3.421,
+      "gamesPlayed": 38
+    },
+    "Roma": {
+      "avgScored": 1.711,
+      "avgConceded": 1.211,
+      "avgShots": 12.526,
+      "avgShotsOnTarget": 4.132,
+      "gamesPlayed": 38
+    },
+    "Salernitana": {
+      "avgScored": 0.842,
+      "avgConceded": 2.132,
+      "avgShots": 10.526,
+      "avgShotsOnTarget": 3.162,
+      "gamesPlayed": 38
+    },
+    "Sassuolo": {
+      "avgScored": 1.132,
+      "avgConceded": 1.974,
+      "avgShots": 12.158,
+      "avgShotsOnTarget": 4.135,
+      "gamesPlayed": 38
+    },
+    "Atalanta": {
+      "avgScored": 1.895,
+      "avgConceded": 1.105,
+      "avgShots": 14.342,
+      "avgShotsOnTarget": 5.447,
+      "gamesPlayed": 38
+    },
+    "Lecce": {
+      "avgScored": 0.842,
+      "avgConceded": 1.421,
+      "avgShots": 13.421,
+      "avgShotsOnTarget": 4.026,
+      "gamesPlayed": 38
+    },
+    "Lazio": {
+      "avgScored": 1.289,
+      "avgConceded": 1.026,
+      "avgShots": 11.579,
+      "avgShotsOnTarget": 3.711,
+      "gamesPlayed": 38
+    },
+    "Udinese": {
+      "avgScored": 0.974,
+      "avgConceded": 1.395,
+      "avgShots": 12.132,
+      "avgShotsOnTarget": 3.658,
+      "gamesPlayed": 38
+    },
+    "Juventus": {
+      "avgScored": 1.421,
+      "avgConceded": 0.816,
+      "avgShots": 14.079,
+      "avgShotsOnTarget": 4.108,
+      "gamesPlayed": 38
+    },
+    "Torino": {
+      "avgScored": 0.947,
+      "avgConceded": 0.947,
+      "avgShots": 11.447,
+      "avgShotsOnTarget": 3.237,
+      "gamesPlayed": 38
+    },
+    "Cagliari": {
+      "avgScored": 1.105,
+      "avgConceded": 1.789,
+      "avgShots": 11.816,
+      "avgShotsOnTarget": 3.649,
+      "gamesPlayed": 38
+    },
+    "Bologna": {
+      "avgScored": 1.421,
+      "avgConceded": 0.842,
+      "avgShots": 12.553,
+      "avgShotsOnTarget": 4.342,
+      "gamesPlayed": 38
+    },
+    "Milan": {
+      "avgScored": 2.0,
+      "avgConceded": 1.289,
+      "avgShots": 14.816,
+      "avgShotsOnTarget": 5.658,
+      "gamesPlayed": 38
+    }
+  },
+  "LALIGA_2324": {
+    "Almeria": {
+      "avgScored": 1.132,
+      "avgConceded": 1.974,
+      "avgShots": 12.632,
+      "avgShotsOnTarget": 4.368,
+      "gamesPlayed": 38
+    },
+    "Vallecano": {
+      "avgScored": 0.763,
+      "avgConceded": 1.263,
+      "avgShots": 12.895,
+      "avgShotsOnTarget": 4.361,
+      "gamesPlayed": 38
+    },
+    "Sevilla": {
+      "avgScored": 1.263,
+      "avgConceded": 1.421,
+      "avgShots": 12.868,
+      "avgShotsOnTarget": 4.289,
+      "gamesPlayed": 38
+    },
+    "Valencia": {
+      "avgScored": 1.053,
+      "avgConceded": 1.184,
+      "avgShots": 9.921,
+      "avgShotsOnTarget": 3.595,
+      "gamesPlayed": 38
+    },
+    "Real Sociedad": {
+      "avgScored": 1.342,
+      "avgConceded": 1.026,
+      "avgShots": 12.132,
+      "avgShotsOnTarget": 4.108,
+      "gamesPlayed": 38
+    },
+    "Girona": {
+      "avgScored": 2.237,
+      "avgConceded": 1.211,
+      "avgShots": 12.711,
+      "avgShotsOnTarget": 5.053,
+      "gamesPlayed": 38
+    },
+    "Las Palmas": {
+      "avgScored": 0.868,
+      "avgConceded": 1.237,
+      "avgShots": 10.263,
+      "avgShotsOnTarget": 3.289,
+      "gamesPlayed": 38
+    },
+    "Mallorca": {
+      "avgScored": 0.868,
+      "avgConceded": 1.158,
+      "avgShots": 11.026,
+      "avgShotsOnTarget": 3.632,
+      "gamesPlayed": 38
+    },
+    "Athletic Bilbao": {
+      "avgScored": 1.605,
+      "avgConceded": 0.974,
+      "avgShots": 12.211,
+      "avgShotsOnTarget": 4.5,
+      "gamesPlayed": 38
+    },
+    "Real Madrid": {
+      "avgScored": 2.289,
+      "avgConceded": 0.684,
+      "avgShots": 15.684,
+      "avgShotsOnTarget": 6.553,
+      "gamesPlayed": 38
+    },
+    "Celta": {
+      "avgScored": 1.211,
+      "avgConceded": 1.5,
+      "avgShots": 12.421,
+      "avgShotsOnTarget": 4.514,
+      "gamesPlayed": 38
+    },
+    "Osasuna": {
+      "avgScored": 1.184,
+      "avgConceded": 1.474,
+      "avgShots": 11.184,
+      "avgShotsOnTarget": 3.421,
+      "gamesPlayed": 38
+    },
+    "Villarreal": {
+      "avgScored": 1.711,
+      "avgConceded": 1.711,
+      "avgShots": 12.316,
+      "avgShotsOnTarget": 4.474,
+      "gamesPlayed": 38
+    },
+    "Real Betis": {
+      "avgScored": 1.263,
+      "avgConceded": 1.184,
+      "avgShots": 12.868,
+      "avgShotsOnTarget": 4.216,
+      "gamesPlayed": 38
+    },
+    "Getafe": {
+      "avgScored": 1.105,
+      "avgConceded": 1.421,
+      "avgShots": 11.947,
+      "avgShotsOnTarget": 4.351,
+      "gamesPlayed": 38
+    },
+    "Barcelona": {
+      "avgScored": 2.079,
+      "avgConceded": 1.158,
+      "avgShots": 15.605,
+      "avgShotsOnTarget": 6.132,
+      "gamesPlayed": 38
+    },
+    "Cadiz": {
+      "avgScored": 0.684,
+      "avgConceded": 1.447,
+      "avgShots": 10.474,
+      "avgShotsOnTarget": 3.237,
+      "gamesPlayed": 38
+    },
+    "Alaves": {
+      "avgScored": 0.947,
+      "avgConceded": 1.211,
+      "avgShots": 12.237,
+      "avgShotsOnTarget": 3.778,
+      "gamesPlayed": 38
+    },
+    "Atlético Madrid": {
+      "avgScored": 1.842,
+      "avgConceded": 1.132,
+      "avgShots": 12.658,
+      "avgShotsOnTarget": 5.514,
+      "gamesPlayed": 38
+    },
+    "Granada": {
+      "avgScored": 1.0,
+      "avgConceded": 2.079,
+      "avgShots": 10.579,
+      "avgShotsOnTarget": 3.474,
+      "gamesPlayed": 38
+    }
+  },
+  "UCL_2324": {
+    "Manchester City": {
+      "avgScored": 1.333,
+      "avgConceded": 0.8,
+      "avgShots": 12.067,
+      "avgShotsOnTarget": 5.333,
+      "gamesPlayed": 15
+    },
+    "Real Madrid": {
+      "avgScored": 0.667,
+      "avgConceded": 1.0,
+      "avgShots": 12.067,
+      "avgShotsOnTarget": 4.267,
+      "gamesPlayed": 15
+    },
+    "Bayern München": {
+      "avgScored": 1.133,
+      "avgConceded": 0.867,
+      "avgShots": 12.6,
+      "avgShotsOnTarget": 4.267,
+      "gamesPlayed": 15
+    },
+    "Borussia Dortmund": {
+      "avgScored": 1.0,
+      "avgConceded": 0.533,
+      "avgShots": 10.067,
+      "avgShotsOnTarget": 5.133,
+      "gamesPlayed": 15
+    },
+    "Arsenal": {
+      "avgScored": 1.0,
+      "avgConceded": 0.733,
+      "avgShots": 11.333,
+      "avgShotsOnTarget": 4.067,
+      "gamesPlayed": 15
+    },
+    "Atlético Madrid": {
+      "avgScored": 0.667,
+      "avgConceded": 0.733,
+      "avgShots": 11.667,
+      "avgShotsOnTarget": 4.2,
+      "gamesPlayed": 15
+    },
+    "Barcelona": {
+      "avgScored": 0.733,
+      "avgConceded": 1.133,
+      "avgShots": 10.4,
+      "avgShotsOnTarget": 3.8,
+      "gamesPlayed": 15
+    },
+    "PSG": {
+      "avgScored": 1.067,
+      "avgConceded": 0.867,
+      "avgShots": 11.133,
+      "avgShotsOnTarget": 3.667,
+      "gamesPlayed": 15
+    },
+    "Inter Milan": {
+      "avgScored": 0.867,
+      "avgConceded": 0.6,
+      "avgShots": 11.8,
+      "avgShotsOnTarget": 4.333,
+      "gamesPlayed": 15
+    },
+    "Napoli": {
+      "avgScored": 0.867,
+      "avgConceded": 0.733,
+      "avgShots": 10.667,
+      "avgShotsOnTarget": 3.867,
+      "gamesPlayed": 15
+    },
+    "Porto": {
+      "avgScored": 0.667,
+      "avgConceded": 1.133,
+      "avgShots": 11.333,
+      "avgShotsOnTarget": 3.267,
+      "gamesPlayed": 15
+    },
+    "Benfica": {
+      "avgScored": 0.667,
+      "avgConceded": 0.8,
+      "avgShots": 11.667,
+      "avgShotsOnTarget": 3.467,
+      "gamesPlayed": 15
+    },
+    "AC Milan": {
+      "avgScored": 0.667,
+      "avgConceded": 1.0,
+      "avgShots": 10.8,
+      "avgShotsOnTarget": 2.6,
+      "gamesPlayed": 15
+    },
+    "RB Leipzig": {
+      "avgScored": 0.733,
+      "avgConceded": 1.067,
+      "avgShots": 8.4,
+      "avgShotsOnTarget": 3.333,
+      "gamesPlayed": 15
+    },
+    "Lazio": {
+      "avgScored": 1.0,
+      "avgConceded": 1.067,
+      "avgShots": 10.467,
+      "avgShotsOnTarget": 3.067,
+      "gamesPlayed": 15
+    },
+    "Celtic": {
+      "avgScored": 1.133,
+      "avgConceded": 1.133,
+      "avgShots": 9.067,
+      "avgShotsOnTarget": 2.867,
+      "gamesPlayed": 15
+    }
+  },
+  "EPL_2425": {
+    "Manchester United": {
+      "avgScored": 1.158,
+      "avgConceded": 1.421,
+      "avgShots": 13.868,
+      "avgShotsOnTarget": 4.703,
+      "gamesPlayed": 38
+    },
+    "Fulham": {
+      "avgScored": 1.421,
+      "avgConceded": 1.421,
+      "avgShots": 13.711,
+      "avgShotsOnTarget": 4.676,
+      "gamesPlayed": 38
+    },
+    "Ipswich": {
+      "avgScored": 0.947,
+      "avgConceded": 2.158,
+      "avgShots": 9.895,
+      "avgShotsOnTarget": 3.432,
+      "gamesPlayed": 38
+    },
+    "Liverpool": {
+      "avgScored": 2.263,
+      "avgConceded": 1.079,
+      "avgShots": 17.053,
+      "avgShotsOnTarget": 5.778,
+      "gamesPlayed": 38
+    },
+    "Arsenal": {
+      "avgScored": 1.816,
+      "avgConceded": 0.895,
+      "avgShots": 14.395,
+      "avgShotsOnTarget": 4.892,
+      "gamesPlayed": 38
+    },
+    "Wolverhampton": {
+      "avgScored": 1.421,
+      "avgConceded": 1.816,
+      "avgShots": 11.342,
+      "avgShotsOnTarget": 4.211,
+      "gamesPlayed": 38
+    },
+    "Everton": {
+      "avgScored": 1.105,
+      "avgConceded": 1.158,
+      "avgShots": 10.658,
+      "avgShotsOnTarget": 3.789,
+      "gamesPlayed": 38
+    },
+    "Brighton": {
+      "avgScored": 1.737,
+      "avgConceded": 1.553,
+      "avgShots": 14.026,
+      "avgShotsOnTarget": 5.026,
+      "gamesPlayed": 38
+    },
+    "Newcastle Utd": {
+      "avgScored": 1.789,
+      "avgConceded": 1.237,
+      "avgShots": 13.789,
+      "avgShotsOnTarget": 4.595,
+      "gamesPlayed": 38
+    },
+    "Southampton": {
+      "avgScored": 0.684,
+      "avgConceded": 2.263,
+      "avgShots": 9.026,
+      "avgShotsOnTarget": 3.0,
+      "gamesPlayed": 38
+    },
+    "Nott'm Forest": {
+      "avgScored": 1.526,
+      "avgConceded": 1.211,
+      "avgShots": 12.184,
+      "avgShotsOnTarget": 4.368,
+      "gamesPlayed": 38
+    },
+    "Bournemouth": {
+      "avgScored": 1.526,
+      "avgConceded": 1.211,
+      "avgShots": 15.263,
+      "avgShotsOnTarget": 5.351,
+      "gamesPlayed": 38
+    },
+    "West Ham": {
+      "avgScored": 1.211,
+      "avgConceded": 1.632,
+      "avgShots": 12.526,
+      "avgShotsOnTarget": 4.056,
+      "gamesPlayed": 38
+    },
+    "Aston Villa": {
+      "avgScored": 1.526,
+      "avgConceded": 1.342,
+      "avgShots": 12.737,
+      "avgShotsOnTarget": 4.474,
+      "gamesPlayed": 38
+    },
+    "Brentford": {
+      "avgScored": 1.737,
+      "avgConceded": 1.5,
+      "avgShots": 11.605,
+      "avgShotsOnTarget": 4.842,
+      "gamesPlayed": 38
+    },
+    "Crystal Palace": {
+      "avgScored": 1.342,
+      "avgConceded": 1.342,
+      "avgShots": 13.579,
+      "avgShotsOnTarget": 4.971,
+      "gamesPlayed": 38
+    },
+    "Chelsea": {
+      "avgScored": 1.684,
+      "avgConceded": 1.132,
+      "avgShots": 15.658,
+      "avgShotsOnTarget": 5.737,
+      "gamesPlayed": 38
+    },
+    "Manchester City": {
+      "avgScored": 1.895,
+      "avgConceded": 1.158,
+      "avgShots": 15.974,
+      "avgShotsOnTarget": 5.73,
+      "gamesPlayed": 38
+    },
+    "Leicester": {
+      "avgScored": 0.868,
+      "avgConceded": 2.105,
+      "avgShots": 8.816,
+      "avgShotsOnTarget": 3.0,
+      "gamesPlayed": 38
+    },
+    "Tottenham Hotspur": {
+      "avgScored": 1.684,
+      "avgConceded": 1.711,
+      "avgShots": 13.079,
+      "avgShotsOnTarget": 4.868,
+      "gamesPlayed": 38
+    }
+  },
+  "BUNDESLIGA_2425": {
+    "M'gladbach": {
+      "avgScored": 1.618,
+      "avgConceded": 1.676,
+      "avgShots": 12.118,
+      "avgShotsOnTarget": 5.0,
+      "gamesPlayed": 34
+    },
+    "Bayer Leverkusen": {
+      "avgScored": 2.118,
+      "avgConceded": 1.265,
+      "avgShots": 14.912,
+      "avgShotsOnTarget": 5.647,
+      "gamesPlayed": 34
+    },
+    "Augsburg": {
+      "avgScored": 1.029,
+      "avgConceded": 1.5,
+      "avgShots": 11.647,
+      "avgShotsOnTarget": 3.588,
+      "gamesPlayed": 34
+    },
+    "Werder Bremen": {
+      "avgScored": 1.588,
+      "avgConceded": 1.676,
+      "avgShots": 12.788,
+      "avgShotsOnTarget": 4.375,
+      "gamesPlayed": 34
+    },
+    "Freiburg": {
+      "avgScored": 1.441,
+      "avgConceded": 1.559,
+      "avgShots": 11.882,
+      "avgShotsOnTarget": 4.235,
+      "gamesPlayed": 34
+    },
+    "Stuttgart": {
+      "avgScored": 1.882,
+      "avgConceded": 1.559,
+      "avgShots": 13.735,
+      "avgShotsOnTarget": 5.441,
+      "gamesPlayed": 34
+    },
+    "Hoffenheim": {
+      "avgScored": 1.353,
+      "avgConceded": 2.0,
+      "avgShots": 12.941,
+      "avgShotsOnTarget": 4.529,
+      "gamesPlayed": 34
+    },
+    "Holstein Kiel": {
+      "avgScored": 1.441,
+      "avgConceded": 2.353,
+      "avgShots": 10.794,
+      "avgShotsOnTarget": 4.273,
+      "gamesPlayed": 34
+    },
+    "Mainz 05": {
+      "avgScored": 1.618,
+      "avgConceded": 1.265,
+      "avgShots": 12.206,
+      "avgShotsOnTarget": 4.412,
+      "gamesPlayed": 34
+    },
+    "Union Berlin": {
+      "avgScored": 1.029,
+      "avgConceded": 1.5,
+      "avgShots": 11.939,
+      "avgShotsOnTarget": 3.636,
+      "gamesPlayed": 34
+    },
+    "RB Leipzig": {
+      "avgScored": 1.559,
+      "avgConceded": 1.412,
+      "avgShots": 11.971,
+      "avgShotsOnTarget": 4.471,
+      "gamesPlayed": 34
+    },
+    "Bochum": {
+      "avgScored": 0.971,
+      "avgConceded": 1.971,
+      "avgShots": 12.848,
+      "avgShotsOnTarget": 4.152,
+      "gamesPlayed": 34
+    },
+    "Borussia Dortmund": {
+      "avgScored": 2.088,
+      "avgConceded": 1.5,
+      "avgShots": 14.088,
+      "avgShotsOnTarget": 4.853,
+      "gamesPlayed": 34
+    },
+    "Eintracht Frankfurt": {
+      "avgScored": 2.0,
+      "avgConceded": 1.353,
+      "avgShots": 14.059,
+      "avgShotsOnTarget": 5.382,
+      "gamesPlayed": 34
+    },
+    "Wolfsburg": {
+      "avgScored": 1.647,
+      "avgConceded": 1.588,
+      "avgShots": 12.794,
+      "avgShotsOnTarget": 4.235,
+      "gamesPlayed": 34
+    },
+    "Bayern München": {
+      "avgScored": 2.912,
+      "avgConceded": 0.941,
+      "avgShots": 18.636,
+      "avgShotsOnTarget": 7.935,
+      "gamesPlayed": 34
+    },
+    "St Pauli": {
+      "avgScored": 0.824,
+      "avgConceded": 1.206,
+      "avgShots": 11.029,
+      "avgShotsOnTarget": 3.455,
+      "gamesPlayed": 34
+    },
+    "Heidenheim": {
+      "avgScored": 1.088,
+      "avgConceded": 1.882,
+      "avgShots": 11.941,
+      "avgShotsOnTarget": 3.941,
+      "gamesPlayed": 34
+    }
+  },
+  "SERIEA_2425": {
+    "Genoa": {
+      "avgScored": 0.974,
+      "avgConceded": 1.289,
+      "avgShots": 10.105,
+      "avgShotsOnTarget": 3.108,
+      "gamesPlayed": 38
+    },
+    "Inter Milan": {
+      "avgScored": 2.079,
+      "avgConceded": 0.921,
+      "avgShots": 15.026,
+      "avgShotsOnTarget": 5.105,
+      "gamesPlayed": 38
+    },
+    "Parma": {
+      "avgScored": 1.158,
+      "avgConceded": 1.526,
+      "avgShots": 11.132,
+      "avgShotsOnTarget": 4.083,
+      "gamesPlayed": 38
+    },
+    "Fiorentina": {
+      "avgScored": 1.579,
+      "avgConceded": 1.079,
+      "avgShots": 11.289,
+      "avgShotsOnTarget": 4.474,
+      "gamesPlayed": 38
+    },
+    "Empoli": {
+      "avgScored": 0.868,
+      "avgConceded": 1.553,
+      "avgShots": 9.605,
+      "avgShotsOnTarget": 2.973,
+      "gamesPlayed": 38
+    },
+    "Monza": {
+      "avgScored": 0.737,
+      "avgConceded": 1.816,
+      "avgShots": 8.763,
+      "avgShotsOnTarget": 2.811,
+      "gamesPlayed": 38
+    },
+    "Milan": {
+      "avgScored": 1.605,
+      "avgConceded": 1.132,
+      "avgShots": 14.658,
+      "avgShotsOnTarget": 5.162,
+      "gamesPlayed": 38
+    },
+    "Torino": {
+      "avgScored": 1.026,
+      "avgConceded": 1.184,
+      "avgShots": 10.132,
+      "avgShotsOnTarget": 3.583,
+      "gamesPlayed": 38
+    },
+    "Bologna": {
+      "avgScored": 1.5,
+      "avgConceded": 1.237,
+      "avgShots": 13.526,
+      "avgShotsOnTarget": 4.595,
+      "gamesPlayed": 38
+    },
+    "Udinese": {
+      "avgScored": 1.079,
+      "avgConceded": 1.474,
+      "avgShots": 11.474,
+      "avgShotsOnTarget": 3.789,
+      "gamesPlayed": 38
+    },
+    "Verona": {
+      "avgScored": 0.895,
+      "avgConceded": 1.737,
+      "avgShots": 9.658,
+      "avgShotsOnTarget": 2.73,
+      "gamesPlayed": 38
+    },
+    "Napoli": {
+      "avgScored": 1.553,
+      "avgConceded": 0.711,
+      "avgShots": 13.289,
+      "avgShotsOnTarget": 4.162,
+      "gamesPlayed": 38
+    },
+    "Cagliari": {
+      "avgScored": 1.053,
+      "avgConceded": 1.474,
+      "avgShots": 11.053,
+      "avgShotsOnTarget": 3.184,
+      "gamesPlayed": 38
+    },
+    "Roma": {
+      "avgScored": 1.474,
+      "avgConceded": 0.921,
+      "avgShots": 13.395,
+      "avgShotsOnTarget": 4.579,
+      "gamesPlayed": 38
+    },
+    "Lazio": {
+      "avgScored": 1.605,
+      "avgConceded": 1.289,
+      "avgShots": 14.105,
+      "avgShotsOnTarget": 5.237,
+      "gamesPlayed": 38
+    },
+    "Venezia": {
+      "avgScored": 0.842,
+      "avgConceded": 1.474,
+      "avgShots": 10.0,
+      "avgShotsOnTarget": 3.421,
+      "gamesPlayed": 38
+    },
+    "Lecce": {
+      "avgScored": 0.711,
+      "avgConceded": 1.526,
+      "avgShots": 11.895,
+      "avgShotsOnTarget": 3.243,
+      "gamesPlayed": 38
+    },
+    "Atalanta": {
+      "avgScored": 2.053,
+      "avgConceded": 0.974,
+      "avgShots": 14.316,
+      "avgShotsOnTarget": 5.105,
+      "gamesPlayed": 38
+    },
+    "Juventus": {
+      "avgScored": 1.526,
+      "avgConceded": 0.921,
+      "avgShots": 13.5,
+      "avgShotsOnTarget": 5.0,
+      "gamesPlayed": 38
+    },
+    "Como": {
+      "avgScored": 1.289,
+      "avgConceded": 1.368,
+      "avgShots": 13.632,
+      "avgShotsOnTarget": 4.763,
+      "gamesPlayed": 38
+    }
+  },
+  "LALIGA_2425": {
+    "Athletic Bilbao": {
+      "avgScored": 1.421,
+      "avgConceded": 0.763,
+      "avgShots": 12.368,
+      "avgShotsOnTarget": 4.053,
+      "gamesPlayed": 38
+    },
+    "Getafe": {
+      "avgScored": 0.895,
+      "avgConceded": 1.026,
+      "avgShots": 11.421,
+      "avgShotsOnTarget": 3.4,
+      "gamesPlayed": 38
+    },
+    "Real Betis": {
+      "avgScored": 1.5,
+      "avgConceded": 1.316,
+      "avgShots": 13.868,
+      "avgShotsOnTarget": 5.0,
+      "gamesPlayed": 38
+    },
+    "Girona": {
+      "avgScored": 1.158,
+      "avgConceded": 1.579,
+      "avgShots": 10.447,
+      "avgShotsOnTarget": 4.114,
+      "gamesPlayed": 38
+    },
+    "Celta": {
+      "avgScored": 1.553,
+      "avgConceded": 1.5,
+      "avgShots": 11.763,
+      "avgShotsOnTarget": 4.658,
+      "gamesPlayed": 38
+    },
+    "Alaves": {
+      "avgScored": 1.0,
+      "avgConceded": 1.263,
+      "avgShots": 10.684,
+      "avgShotsOnTarget": 3.526,
+      "gamesPlayed": 38
+    },
+    "Las Palmas": {
+      "avgScored": 1.053,
+      "avgConceded": 1.605,
+      "avgShots": 10.789,
+      "avgShotsOnTarget": 3.711,
+      "gamesPlayed": 38
+    },
+    "Sevilla": {
+      "avgScored": 1.105,
+      "avgConceded": 1.447,
+      "avgShots": 12.421,
+      "avgShotsOnTarget": 4.297,
+      "gamesPlayed": 38
+    },
+    "Osasuna": {
+      "avgScored": 1.263,
+      "avgConceded": 1.368,
+      "avgShots": 11.053,
+      "avgShotsOnTarget": 3.447,
+      "gamesPlayed": 38
+    },
+    "Leganes": {
+      "avgScored": 1.026,
+      "avgConceded": 1.474,
+      "avgShots": 9.132,
+      "avgShotsOnTarget": 3.278,
+      "gamesPlayed": 38
+    },
+    "Valencia": {
+      "avgScored": 1.158,
+      "avgConceded": 1.421,
+      "avgShots": 10.132,
+      "avgShotsOnTarget": 3.324,
+      "gamesPlayed": 38
+    },
+    "Barcelona": {
+      "avgScored": 2.684,
+      "avgConceded": 1.026,
+      "avgShots": 17.842,
+      "avgShotsOnTarget": 6.579,
+      "gamesPlayed": 38
+    },
+    "Real Sociedad": {
+      "avgScored": 0.921,
+      "avgConceded": 1.211,
+      "avgShots": 10.184,
+      "avgShotsOnTarget": 3.514,
+      "gamesPlayed": 38
+    },
+    "Vallecano": {
+      "avgScored": 1.079,
+      "avgConceded": 1.184,
+      "avgShots": 13.579,
+      "avgShotsOnTarget": 4.611,
+      "gamesPlayed": 38
+    },
+    "Mallorca": {
+      "avgScored": 0.921,
+      "avgConceded": 1.158,
+      "avgShots": 10.132,
+      "avgShotsOnTarget": 3.0,
+      "gamesPlayed": 38
+    },
+    "Real Madrid": {
+      "avgScored": 2.053,
+      "avgConceded": 1.0,
+      "avgShots": 16.658,
+      "avgShotsOnTarget": 6.514,
+      "gamesPlayed": 38
+    },
+    "Valladolid": {
+      "avgScored": 0.684,
+      "avgConceded": 2.368,
+      "avgShots": 8.816,
+      "avgShotsOnTarget": 2.919,
+      "gamesPlayed": 38
+    },
+    "Espanol": {
+      "avgScored": 1.053,
+      "avgConceded": 1.342,
+      "avgShots": 9.421,
+      "avgShotsOnTarget": 2.789,
+      "gamesPlayed": 38
+    },
+    "Villarreal": {
+      "avgScored": 1.868,
+      "avgConceded": 1.342,
+      "avgShots": 13.895,
+      "avgShotsOnTarget": 4.703,
+      "gamesPlayed": 38
+    },
+    "Atlético Madrid": {
+      "avgScored": 1.789,
+      "avgConceded": 0.789,
+      "avgShots": 12.316,
+      "avgShotsOnTarget": 4.816,
+      "gamesPlayed": 38
+    }
+  },
+  "UCL_2425": {
+    "Manchester City": {
+      "avgScored": 1.419,
+      "avgConceded": 0.871,
+      "avgShots": 12.29,
+      "avgShotsOnTarget": 4.323,
+      "gamesPlayed": 31
+    },
+    "Real Madrid": {
+      "avgScored": 1.258,
+      "avgConceded": 0.774,
+      "avgShots": 12.065,
+      "avgShotsOnTarget": 4.677,
+      "gamesPlayed": 31
+    },
+    "Bayern München": {
+      "avgScored": 1.065,
+      "avgConceded": 0.71,
+      "avgShots": 12.0,
+      "avgShotsOnTarget": 4.968,
+      "gamesPlayed": 31
+    },
+    "Paris SG": {
+      "avgScored": 0.871,
+      "avgConceded": 0.484,
+      "avgShots": 11.355,
+      "avgShotsOnTarget": 4.71,
+      "gamesPlayed": 31
+    },
+    "Arsenal": {
+      "avgScored": 0.839,
+      "avgConceded": 0.548,
+      "avgShots": 11.806,
+      "avgShotsOnTarget": 3.806,
+      "gamesPlayed": 31
+    },
+    "Barcelona": {
+      "avgScored": 1.161,
+      "avgConceded": 1.0,
+      "avgShots": 11.0,
+      "avgShotsOnTarget": 4.548,
+      "gamesPlayed": 31
+    },
+    "Liverpool": {
+      "avgScored": 0.839,
+      "avgConceded": 0.806,
+      "avgShots": 11.258,
+      "avgShotsOnTarget": 4.226,
+      "gamesPlayed": 31
+    },
+    "Atlético Madrid": {
+      "avgScored": 0.774,
+      "avgConceded": 0.645,
+      "avgShots": 11.29,
+      "avgShotsOnTarget": 3.839,
+      "gamesPlayed": 31
+    },
+    "Inter Milan": {
+      "avgScored": 0.839,
+      "avgConceded": 0.871,
+      "avgShots": 12.806,
+      "avgShotsOnTarget": 4.258,
+      "gamesPlayed": 31
+    },
+    "Juventus": {
+      "avgScored": 0.871,
+      "avgConceded": 0.903,
+      "avgShots": 10.903,
+      "avgShotsOnTarget": 4.0,
+      "gamesPlayed": 31
+    },
+    "Borussia Dortmund": {
+      "avgScored": 1.355,
+      "avgConceded": 0.645,
+      "avgShots": 9.71,
+      "avgShotsOnTarget": 3.806,
+      "gamesPlayed": 31
+    },
+    "RB Leipzig": {
+      "avgScored": 0.903,
+      "avgConceded": 1.0,
+      "avgShots": 10.871,
+      "avgShotsOnTarget": 3.71,
+      "gamesPlayed": 31
+    },
+    "Benfica": {
+      "avgScored": 0.677,
+      "avgConceded": 0.677,
+      "avgShots": 10.871,
+      "avgShotsOnTarget": 3.806,
+      "gamesPlayed": 31
+    },
+    "Club Brugge": {
+      "avgScored": 0.742,
+      "avgConceded": 0.71,
+      "avgShots": 10.387,
+      "avgShotsOnTarget": 4.032,
+      "gamesPlayed": 31
+    },
+    "Bayer Leverkusen": {
+      "avgScored": 0.806,
+      "avgConceded": 0.968,
+      "avgShots": 11.0,
+      "avgShotsOnTarget": 3.871,
+      "gamesPlayed": 31
+    },
+    "Feyenoord": {
+      "avgScored": 0.871,
+      "avgConceded": 0.71,
+      "avgShots": 10.226,
+      "avgShotsOnTarget": 4.161,
+      "gamesPlayed": 31
+    },
+    "Aston Villa": {
+      "avgScored": 0.742,
+      "avgConceded": 1.097,
+      "avgShots": 11.161,
+      "avgShotsOnTarget": 3.355,
+      "gamesPlayed": 31
+    },
+    "PSV": {
+      "avgScored": 0.677,
+      "avgConceded": 0.871,
+      "avgShots": 11.097,
+      "avgShotsOnTarget": 3.613,
+      "gamesPlayed": 31
+    },
+    "Slavia Prague": {
+      "avgScored": 0.71,
+      "avgConceded": 0.968,
+      "avgShots": 11.774,
+      "avgShotsOnTarget": 3.742,
+      "gamesPlayed": 31
+    },
+    "Girona": {
+      "avgScored": 1.097,
+      "avgConceded": 1.065,
+      "avgShots": 10.677,
+      "avgShotsOnTarget": 3.806,
+      "gamesPlayed": 31
+    },
+    "Monaco": {
+      "avgScored": 0.839,
+      "avgConceded": 0.839,
+      "avgShots": 10.258,
+      "avgShotsOnTarget": 3.355,
+      "gamesPlayed": 31
+    },
+    "Sporting CP": {
+      "avgScored": 0.806,
+      "avgConceded": 1.065,
+      "avgShots": 10.387,
+      "avgShotsOnTarget": 3.516,
+      "gamesPlayed": 31
+    },
+    "Red Bull Salzburg": {
+      "avgScored": 0.613,
+      "avgConceded": 0.935,
+      "avgShots": 11.355,
+      "avgShotsOnTarget": 3.258,
+      "gamesPlayed": 31
+    },
+    "Atalanta": {
+      "avgScored": 1.032,
+      "avgConceded": 0.871,
+      "avgShots": 10.742,
+      "avgShotsOnTarget": 2.903,
+      "gamesPlayed": 31
+    },
+    "Stuttgart": {
+      "avgScored": 0.806,
+      "avgConceded": 1.129,
+      "avgShots": 9.29,
+      "avgShotsOnTarget": 3.097,
+      "gamesPlayed": 31
+    },
+    "Dinamo Zagreb": {
+      "avgScored": 0.903,
+      "avgConceded": 0.968,
+      "avgShots": 10.419,
+      "avgShotsOnTarget": 3.29,
+      "gamesPlayed": 31
+    },
+    "Young Boys": {
+      "avgScored": 0.806,
+      "avgConceded": 1.161,
+      "avgShots": 10.323,
+      "avgShotsOnTarget": 3.129,
+      "gamesPlayed": 31
+    },
+    "Red Star Belgrade": {
+      "avgScored": 1.0,
+      "avgConceded": 1.258,
+      "avgShots": 9.355,
+      "avgShotsOnTarget": 2.839,
+      "gamesPlayed": 31
+    },
+    "Shakhtar": {
+      "avgScored": 0.742,
+      "avgConceded": 0.806,
+      "avgShots": 10.0,
+      "avgShotsOnTarget": 3.194,
+      "gamesPlayed": 31
+    },
+    "Sturm Graz": {
+      "avgScored": 0.71,
+      "avgConceded": 0.935,
+      "avgShots": 8.742,
+      "avgShotsOnTarget": 2.968,
+      "gamesPlayed": 31
+    },
+    "Sparta Prague": {
+      "avgScored": 0.903,
+      "avgConceded": 0.968,
+      "avgShots": 10.419,
+      "avgShotsOnTarget": 2.613,
+      "gamesPlayed": 31
+    },
+    "Bologna": {
+      "avgScored": 0.677,
+      "avgConceded": 1.097,
+      "avgShots": 9.194,
+      "avgShotsOnTarget": 3.129,
+      "gamesPlayed": 31
+    }
+  },
+  "EPL_2526": {
+    "Liverpool": {
+      "avgScored": 1.613,
+      "avgConceded": 1.355,
+      "avgShots": 15.677,
+      "avgShotsOnTarget": 4.517,
+      "gamesPlayed": 31
+    },
+    "Bournemouth": {
+      "avgScored": 1.484,
+      "avgConceded": 1.548,
+      "avgShots": 14.032,
+      "avgShotsOnTarget": 4.806,
+      "gamesPlayed": 31
+    },
+    "Aston Villa": {
+      "avgScored": 1.355,
+      "avgConceded": 1.194,
+      "avgShots": 12.806,
+      "avgShotsOnTarget": 4.355,
+      "gamesPlayed": 31
+    },
+    "Newcastle Utd": {
+      "avgScored": 1.419,
+      "avgConceded": 1.452,
+      "avgShots": 13.194,
+      "avgShotsOnTarget": 4.71,
+      "gamesPlayed": 31
+    },
+    "Brighton": {
+      "avgScored": 1.323,
+      "avgConceded": 1.194,
+      "avgShots": 12.839,
+      "avgShotsOnTarget": 4.452,
+      "gamesPlayed": 31
+    },
+    "Fulham": {
+      "avgScored": 1.387,
+      "avgConceded": 1.419,
+      "avgShots": 12.258,
+      "avgShotsOnTarget": 3.8,
+      "gamesPlayed": 31
+    },
+    "Sunderland": {
+      "avgScored": 1.032,
+      "avgConceded": 1.161,
+      "avgShots": 9.871,
+      "avgShotsOnTarget": 3.29,
+      "gamesPlayed": 31
+    },
+    "West Ham": {
+      "avgScored": 1.161,
+      "avgConceded": 1.839,
+      "avgShots": 10.129,
+      "avgShotsOnTarget": 3.467,
+      "gamesPlayed": 31
+    },
+    "Tottenham Hotspur": {
+      "avgScored": 1.29,
+      "avgConceded": 1.613,
+      "avgShots": 11.129,
+      "avgShotsOnTarget": 3.806,
+      "gamesPlayed": 31
+    },
+    "Burnley": {
+      "avgScored": 1.065,
+      "avgConceded": 1.968,
+      "avgShots": 9.258,
+      "avgShotsOnTarget": 3.286,
+      "gamesPlayed": 31
+    },
+    "Wolverhampton": {
+      "avgScored": 0.774,
+      "avgConceded": 1.742,
+      "avgShots": 9.226,
+      "avgShotsOnTarget": 3.258,
+      "gamesPlayed": 31
+    },
+    "Manchester City": {
+      "avgScored": 2.0,
+      "avgConceded": 0.933,
+      "avgShots": 14.767,
+      "avgShotsOnTarget": 5.233,
+      "gamesPlayed": 30
+    },
+    "Chelsea": {
+      "avgScored": 1.71,
+      "avgConceded": 1.226,
+      "avgShots": 13.742,
+      "avgShotsOnTarget": 4.677,
+      "gamesPlayed": 31
+    },
+    "Crystal Palace": {
+      "avgScored": 1.1,
+      "avgConceded": 1.167,
+      "avgShots": 11.667,
+      "avgShotsOnTarget": 3.759,
+      "gamesPlayed": 30
+    },
+    "Nott'm Forest": {
+      "avgScored": 1.0,
+      "avgConceded": 1.387,
+      "avgShots": 12.645,
+      "avgShotsOnTarget": 4.1,
+      "gamesPlayed": 31
+    },
+    "Brentford": {
+      "avgScored": 1.484,
+      "avgConceded": 1.355,
+      "avgShots": 10.323,
+      "avgShotsOnTarget": 3.935,
+      "gamesPlayed": 31
+    },
+    "Manchester United": {
+      "avgScored": 1.806,
+      "avgConceded": 1.387,
+      "avgShots": 15.871,
+      "avgShotsOnTarget": 5.742,
+      "gamesPlayed": 31
+    },
+    "Arsenal": {
+      "avgScored": 1.968,
+      "avgConceded": 0.71,
+      "avgShots": 14.645,
+      "avgShotsOnTarget": 4.893,
+      "gamesPlayed": 31
+    },
+    "Leeds": {
+      "avgScored": 1.194,
+      "avgConceded": 1.548,
+      "avgShots": 12.484,
+      "avgShotsOnTarget": 3.9,
+      "gamesPlayed": 31
+    },
+    "Everton": {
+      "avgScored": 1.194,
+      "avgConceded": 1.129,
+      "avgShots": 10.968,
+      "avgShotsOnTarget": 3.5,
+      "gamesPlayed": 31
+    }
+  },
+  "BUNDESLIGA_2526": {
+    "Bayern München": {
+      "avgScored": 3.593,
+      "avgConceded": 0.926,
+      "avgShots": 19.037,
+      "avgShotsOnTarget": 8.577,
+      "gamesPlayed": 27
+    },
+    "RB Leipzig": {
+      "avgScored": 1.963,
+      "avgConceded": 1.296,
+      "avgShots": 15.778,
+      "avgShotsOnTarget": 5.815,
+      "gamesPlayed": 27
+    },
+    "Eintracht Frankfurt": {
+      "avgScored": 1.852,
+      "avgConceded": 1.889,
+      "avgShots": 11.519,
+      "avgShotsOnTarget": 4.37,
+      "gamesPlayed": 27
+    },
+    "Werder Bremen": {
+      "avgScored": 1.111,
+      "avgConceded": 1.741,
+      "avgShots": 13.407,
+      "avgShotsOnTarget": 4.111,
+      "gamesPlayed": 27
+    },
+    "Freiburg": {
+      "avgScored": 1.444,
+      "avgConceded": 1.63,
+      "avgShots": 12.741,
+      "avgShotsOnTarget": 4.333,
+      "gamesPlayed": 27
+    },
+    "Augsburg": {
+      "avgScored": 1.222,
+      "avgConceded": 1.852,
+      "avgShots": 12.778,
+      "avgShotsOnTarget": 4.444,
+      "gamesPlayed": 27
+    },
+    "Heidenheim": {
+      "avgScored": 1.0,
+      "avgConceded": 2.259,
+      "avgShots": 11.259,
+      "avgShotsOnTarget": 3.37,
+      "gamesPlayed": 27
+    },
+    "Wolfsburg": {
+      "avgScored": 1.296,
+      "avgConceded": 2.111,
+      "avgShots": 11.37,
+      "avgShotsOnTarget": 3.889,
+      "gamesPlayed": 27
+    },
+    "Bayer Leverkusen": {
+      "avgScored": 1.926,
+      "avgConceded": 1.333,
+      "avgShots": 14.111,
+      "avgShotsOnTarget": 4.667,
+      "gamesPlayed": 27
+    },
+    "Hoffenheim": {
+      "avgScored": 2.0,
+      "avgConceded": 1.444,
+      "avgShots": 13.852,
+      "avgShotsOnTarget": 5.222,
+      "gamesPlayed": 27
+    },
+    "Union Berlin": {
+      "avgScored": 1.148,
+      "avgConceded": 1.704,
+      "avgShots": 11.963,
+      "avgShotsOnTarget": 3.444,
+      "gamesPlayed": 27
+    },
+    "Stuttgart": {
+      "avgScored": 2.074,
+      "avgConceded": 1.333,
+      "avgShots": 14.963,
+      "avgShotsOnTarget": 5.963,
+      "gamesPlayed": 27
+    },
+    "St Pauli": {
+      "avgScored": 0.889,
+      "avgConceded": 1.63,
+      "avgShots": 10.407,
+      "avgShotsOnTarget": 3.444,
+      "gamesPlayed": 27
+    },
+    "Borussia Dortmund": {
+      "avgScored": 2.148,
+      "avgConceded": 1.037,
+      "avgShots": 13.519,
+      "avgShotsOnTarget": 4.926,
+      "gamesPlayed": 27
+    },
+    "Mainz 05": {
+      "avgScored": 1.222,
+      "avgConceded": 1.556,
+      "avgShots": 11.407,
+      "avgShotsOnTarget": 3.704,
+      "gamesPlayed": 27
+    },
+    "FC Koln": {
+      "avgScored": 1.407,
+      "avgConceded": 1.741,
+      "avgShots": 12.815,
+      "avgShotsOnTarget": 4.259,
+      "gamesPlayed": 27
+    },
+    "M'gladbach": {
+      "avgScored": 1.222,
+      "avgConceded": 1.704,
+      "avgShots": 11.481,
+      "avgShotsOnTarget": 4.308,
+      "gamesPlayed": 27
+    },
+    "Hamburg": {
+      "avgScored": 1.148,
+      "avgConceded": 1.481,
+      "avgShots": 12.074,
+      "avgShotsOnTarget": 4.593,
+      "gamesPlayed": 27
+    }
+  },
+  "SERIEA_2526": {
+    "Genoa": {
+      "avgScored": 1.2,
+      "avgConceded": 1.4,
+      "avgShots": 11.767,
+      "avgShotsOnTarget": 3.967,
+      "gamesPlayed": 30
+    },
+    "Lecce": {
+      "avgScored": 0.7,
+      "avgConceded": 1.333,
+      "avgShots": 9.867,
+      "avgShotsOnTarget": 2.464,
+      "gamesPlayed": 30
+    },
+    "Sassuolo": {
+      "avgScored": 1.2,
+      "avgConceded": 1.333,
+      "avgShots": 10.433,
+      "avgShotsOnTarget": 3.7,
+      "gamesPlayed": 30
+    },
+    "Napoli": {
+      "avgScored": 1.533,
+      "avgConceded": 1.0,
+      "avgShots": 13.033,
+      "avgShotsOnTarget": 4.857,
+      "gamesPlayed": 30
+    },
+    "Milan": {
+      "avgScored": 1.567,
+      "avgConceded": 0.767,
+      "avgShots": 13.733,
+      "avgShotsOnTarget": 4.5,
+      "gamesPlayed": 30
+    },
+    "Cremonese": {
+      "avgScored": 0.833,
+      "avgConceded": 1.467,
+      "avgShots": 9.2,
+      "avgShotsOnTarget": 3.2,
+      "gamesPlayed": 30
+    },
+    "Roma": {
+      "avgScored": 1.333,
+      "avgConceded": 0.767,
+      "avgShots": 13.2,
+      "avgShotsOnTarget": 4.433,
+      "gamesPlayed": 30
+    },
+    "Bologna": {
+      "avgScored": 1.267,
+      "avgConceded": 1.2,
+      "avgShots": 13.4,
+      "avgShotsOnTarget": 3.833,
+      "gamesPlayed": 30
+    },
+    "Cagliari": {
+      "avgScored": 1.033,
+      "avgConceded": 1.4,
+      "avgShots": 10.0,
+      "avgShotsOnTarget": 3.63,
+      "gamesPlayed": 30
+    },
+    "Fiorentina": {
+      "avgScored": 1.167,
+      "avgConceded": 1.467,
+      "avgShots": 13.7,
+      "avgShotsOnTarget": 3.667,
+      "gamesPlayed": 30
+    },
+    "Como": {
+      "avgScored": 1.767,
+      "avgConceded": 0.733,
+      "avgShots": 14.267,
+      "avgShotsOnTarget": 5.167,
+      "gamesPlayed": 30
+    },
+    "Lazio": {
+      "avgScored": 1.033,
+      "avgConceded": 0.933,
+      "avgShots": 11.1,
+      "avgShotsOnTarget": 4.0,
+      "gamesPlayed": 30
+    },
+    "Atalanta": {
+      "avgScored": 1.367,
+      "avgConceded": 0.9,
+      "avgShots": 14.767,
+      "avgShotsOnTarget": 4.793,
+      "gamesPlayed": 30
+    },
+    "Pisa": {
+      "avgScored": 0.767,
+      "avgConceded": 1.8,
+      "avgShots": 9.867,
+      "avgShotsOnTarget": 2.926,
+      "gamesPlayed": 30
+    },
+    "Juventus": {
+      "avgScored": 1.733,
+      "avgConceded": 0.967,
+      "avgShots": 16.867,
+      "avgShotsOnTarget": 6.138,
+      "gamesPlayed": 30
+    },
+    "Parma": {
+      "avgScored": 0.7,
+      "avgConceded": 1.267,
+      "avgShots": 11.3,
+      "avgShotsOnTarget": 2.897,
+      "gamesPlayed": 30
+    },
+    "Udinese": {
+      "avgScored": 1.167,
+      "avgConceded": 1.4,
+      "avgShots": 11.167,
+      "avgShotsOnTarget": 3.6,
+      "gamesPlayed": 30
+    },
+    "Verona": {
+      "avgScored": 0.733,
+      "avgConceded": 1.733,
+      "avgShots": 10.833,
+      "avgShotsOnTarget": 3.821,
+      "gamesPlayed": 30
+    },
+    "Inter Milan": {
+      "avgScored": 2.2,
+      "avgConceded": 0.8,
+      "avgShots": 18.0,
+      "avgShotsOnTarget": 6.077,
+      "gamesPlayed": 30
+    },
+    "Torino": {
+      "avgScored": 1.133,
+      "avgConceded": 1.767,
+      "avgShots": 11.933,
+      "avgShotsOnTarget": 4.367,
+      "gamesPlayed": 30
+    }
+  },
+  "LALIGA_2526": {
+    "Girona": {
+      "avgScored": 1.069,
+      "avgConceded": 1.517,
+      "avgShots": 10.414,
+      "avgShotsOnTarget": 4.0,
+      "gamesPlayed": 29
+    },
+    "Vallecano": {
+      "avgScored": 0.966,
+      "avgConceded": 1.207,
+      "avgShots": 13.345,
+      "avgShotsOnTarget": 4.552,
+      "gamesPlayed": 29
+    },
+    "Villarreal": {
+      "avgScored": 1.862,
+      "avgConceded": 1.172,
+      "avgShots": 12.276,
+      "avgShotsOnTarget": 4.679,
+      "gamesPlayed": 29
+    },
+    "Oviedo": {
+      "avgScored": 0.69,
+      "avgConceded": 1.655,
+      "avgShots": 9.931,
+      "avgShotsOnTarget": 3.207,
+      "gamesPlayed": 29
+    },
+    "Mallorca": {
+      "avgScored": 1.172,
+      "avgConceded": 1.621,
+      "avgShots": 10.552,
+      "avgShotsOnTarget": 4.069,
+      "gamesPlayed": 29
+    },
+    "Barcelona": {
+      "avgScored": 2.69,
+      "avgConceded": 0.966,
+      "avgShots": 19.655,
+      "avgShotsOnTarget": 7.172,
+      "gamesPlayed": 29
+    },
+    "Alaves": {
+      "avgScored": 1.034,
+      "avgConceded": 1.414,
+      "avgShots": 11.862,
+      "avgShotsOnTarget": 4.036,
+      "gamesPlayed": 29
+    },
+    "Levante": {
+      "avgScored": 1.172,
+      "avgConceded": 1.655,
+      "avgShots": 11.724,
+      "avgShotsOnTarget": 3.517,
+      "gamesPlayed": 29
+    },
+    "Valencia": {
+      "avgScored": 1.103,
+      "avgConceded": 1.448,
+      "avgShots": 11.345,
+      "avgShotsOnTarget": 3.107,
+      "gamesPlayed": 29
+    },
+    "Real Sociedad": {
+      "avgScored": 1.517,
+      "avgConceded": 1.552,
+      "avgShots": 12.828,
+      "avgShotsOnTarget": 4.793,
+      "gamesPlayed": 29
+    },
+    "Celta": {
+      "avgScored": 1.414,
+      "avgConceded": 1.207,
+      "avgShots": 10.862,
+      "avgShotsOnTarget": 4.138,
+      "gamesPlayed": 29
+    },
+    "Getafe": {
+      "avgScored": 0.862,
+      "avgConceded": 1.069,
+      "avgShots": 9.517,
+      "avgShotsOnTarget": 2.897,
+      "gamesPlayed": 29
+    },
+    "Athletic Bilbao": {
+      "avgScored": 1.103,
+      "avgConceded": 1.414,
+      "avgShots": 14.172,
+      "avgShotsOnTarget": 4.69,
+      "gamesPlayed": 29
+    },
+    "Sevilla": {
+      "avgScored": 1.276,
+      "avgConceded": 1.69,
+      "avgShots": 11.241,
+      "avgShotsOnTarget": 3.759,
+      "gamesPlayed": 29
+    },
+    "Espanol": {
+      "avgScored": 1.241,
+      "avgConceded": 1.517,
+      "avgShots": 12.966,
+      "avgShotsOnTarget": 4.276,
+      "gamesPlayed": 29
+    },
+    "Atlético Madrid": {
+      "avgScored": 1.69,
+      "avgConceded": 0.966,
+      "avgShots": 13.655,
+      "avgShotsOnTarget": 5.552,
+      "gamesPlayed": 29
+    },
+    "Elche": {
+      "avgScored": 1.31,
+      "avgConceded": 1.586,
+      "avgShots": 11.138,
+      "avgShotsOnTarget": 3.931,
+      "gamesPlayed": 29
+    },
+    "Real Betis": {
+      "avgScored": 1.517,
+      "avgConceded": 1.276,
+      "avgShots": 14.552,
+      "avgShotsOnTarget": 4.793,
+      "gamesPlayed": 29
+    },
+    "Real Madrid": {
+      "avgScored": 2.172,
+      "avgConceded": 0.897,
+      "avgShots": 18.069,
+      "avgShotsOnTarget": 6.929,
+      "gamesPlayed": 29
+    },
+    "Osasuna": {
+      "avgScored": 1.172,
+      "avgConceded": 1.207,
+      "avgShots": 11.586,
+      "avgShotsOnTarget": 3.724,
+      "gamesPlayed": 29
+    }
+  },
+  "UCL_2526": {
+    "Manchester City": {
+      "avgScored": 0.742,
+      "avgConceded": 0.806,
+      "avgShots": 11.645,
+      "avgShotsOnTarget": 4.387,
+      "gamesPlayed": 31
+    },
+    "Real Madrid": {
+      "avgScored": 1.0,
+      "avgConceded": 0.677,
+      "avgShots": 11.806,
+      "avgShotsOnTarget": 4.839,
+      "gamesPlayed": 31
+    },
+    "Bayern München": {
+      "avgScored": 0.935,
+      "avgConceded": 0.742,
+      "avgShots": 11.129,
+      "avgShotsOnTarget": 4.452,
+      "gamesPlayed": 31
+    },
+    "Paris SG": {
+      "avgScored": 0.806,
+      "avgConceded": 0.871,
+      "avgShots": 12.484,
+      "avgShotsOnTarget": 4.645,
+      "gamesPlayed": 31
+    },
+    "Arsenal": {
+      "avgScored": 1.194,
+      "avgConceded": 0.742,
+      "avgShots": 12.129,
+      "avgShotsOnTarget": 4.258,
+      "gamesPlayed": 31
+    },
+    "Barcelona": {
+      "avgScored": 1.129,
+      "avgConceded": 0.677,
+      "avgShots": 12.419,
+      "avgShotsOnTarget": 4.355,
+      "gamesPlayed": 31
+    },
+    "Liverpool": {
+      "avgScored": 0.839,
+      "avgConceded": 0.774,
+      "avgShots": 11.806,
+      "avgShotsOnTarget": 4.065,
+      "gamesPlayed": 31
+    },
+    "Atlético Madrid": {
+      "avgScored": 1.032,
+      "avgConceded": 0.581,
+      "avgShots": 12.129,
+      "avgShotsOnTarget": 4.032,
+      "gamesPlayed": 31
+    },
+    "Inter Milan": {
+      "avgScored": 0.806,
+      "avgConceded": 0.742,
+      "avgShots": 11.29,
+      "avgShotsOnTarget": 4.677,
+      "gamesPlayed": 31
+    },
+    "Juventus": {
+      "avgScored": 0.903,
+      "avgConceded": 0.613,
+      "avgShots": 12.548,
+      "avgShotsOnTarget": 3.871,
+      "gamesPlayed": 31
+    },
+    "Chelsea": {
+      "avgScored": 0.774,
+      "avgConceded": 1.0,
+      "avgShots": 11.484,
+      "avgShotsOnTarget": 4.032,
+      "gamesPlayed": 31
+    },
+    "Borussia Dortmund": {
+      "avgScored": 0.645,
+      "avgConceded": 0.774,
+      "avgShots": 10.0,
+      "avgShotsOnTarget": 4.387,
+      "gamesPlayed": 31
+    },
+    "Bayer Leverkusen": {
+      "avgScored": 1.032,
+      "avgConceded": 0.871,
+      "avgShots": 10.419,
+      "avgShotsOnTarget": 3.839,
+      "gamesPlayed": 31
+    },
+    "Atalanta": {
+      "avgScored": 0.742,
+      "avgConceded": 1.0,
+      "avgShots": 9.806,
+      "avgShotsOnTarget": 4.065,
+      "gamesPlayed": 31
+    },
+    "Benfica": {
+      "avgScored": 0.806,
+      "avgConceded": 0.935,
+      "avgShots": 11.355,
+      "avgShotsOnTarget": 3.548,
+      "gamesPlayed": 31
+    },
+    "Porto": {
+      "avgScored": 1.0,
+      "avgConceded": 0.774,
+      "avgShots": 10.935,
+      "avgShotsOnTarget": 3.645,
+      "gamesPlayed": 31
+    },
+    "Aston Villa": {
+      "avgScored": 1.065,
+      "avgConceded": 0.935,
+      "avgShots": 9.613,
+      "avgShotsOnTarget": 3.419,
+      "gamesPlayed": 31
+    },
+    "Monaco": {
+      "avgScored": 0.839,
+      "avgConceded": 0.645,
+      "avgShots": 10.387,
+      "avgShotsOnTarget": 3.806,
+      "gamesPlayed": 31
+    },
+    "PSV": {
+      "avgScored": 0.968,
+      "avgConceded": 1.161,
+      "avgShots": 9.226,
+      "avgShotsOnTarget": 3.323,
+      "gamesPlayed": 31
+    },
+    "Sporting CP": {
+      "avgScored": 0.742,
+      "avgConceded": 1.0,
+      "avgShots": 10.968,
+      "avgShotsOnTarget": 3.452,
+      "gamesPlayed": 31
+    },
+    "RB Leipzig": {
+      "avgScored": 1.323,
+      "avgConceded": 0.935,
+      "avgShots": 11.258,
+      "avgShotsOnTarget": 3.323,
+      "gamesPlayed": 31
+    },
+    "Girona": {
+      "avgScored": 0.484,
+      "avgConceded": 0.548,
+      "avgShots": 9.226,
+      "avgShotsOnTarget": 3.452,
+      "gamesPlayed": 31
+    },
+    "Feyenoord": {
+      "avgScored": 0.742,
+      "avgConceded": 1.032,
+      "avgShots": 10.935,
+      "avgShotsOnTarget": 3.774,
+      "gamesPlayed": 31
+    },
+    "Club Brugge": {
+      "avgScored": 1.0,
+      "avgConceded": 0.806,
+      "avgShots": 8.387,
+      "avgShotsOnTarget": 3.742,
+      "gamesPlayed": 31
+    },
+    "Villarreal": {
+      "avgScored": 0.806,
+      "avgConceded": 0.968,
+      "avgShots": 8.548,
+      "avgShotsOnTarget": 3.581,
+      "gamesPlayed": 31
+    },
+    "Napoli": {
+      "avgScored": 0.839,
+      "avgConceded": 0.903,
+      "avgShots": 10.742,
+      "avgShotsOnTarget": 3.29,
+      "gamesPlayed": 31
+    },
+    "AC Milan": {
+      "avgScored": 0.548,
+      "avgConceded": 1.032,
+      "avgShots": 9.903,
+      "avgShotsOnTarget": 3.097,
+      "gamesPlayed": 31
+    },
+    "Red Bull Salzburg": {
+      "avgScored": 0.968,
+      "avgConceded": 0.774,
+      "avgShots": 10.226,
+      "avgShotsOnTarget": 3.0,
+      "gamesPlayed": 31
+    },
+    "Shakhtar": {
+      "avgScored": 0.742,
+      "avgConceded": 0.774,
+      "avgShots": 9.484,
+      "avgShotsOnTarget": 3.419,
+      "gamesPlayed": 31
+    },
+    "Slavia Prague": {
+      "avgScored": 0.742,
+      "avgConceded": 1.29,
+      "avgShots": 9.452,
+      "avgShotsOnTarget": 3.581,
+      "gamesPlayed": 31
+    },
+    "PAOK": {
+      "avgScored": 0.677,
+      "avgConceded": 0.806,
+      "avgShots": 9.29,
+      "avgShotsOnTarget": 3.452,
+      "gamesPlayed": 31
+    },
+    "Galatasaray": {
+      "avgScored": 0.452,
+      "avgConceded": 1.129,
+      "avgShots": 9.677,
+      "avgShotsOnTarget": 2.161,
+      "gamesPlayed": 31
+    }
+  }
+}

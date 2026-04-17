@@ -1,0 +1,29 @@
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# 용량 큰 데이터 파일 (GitHub 100MB 제한)
+python/data/espn_matches.json
+python/data/injury_records.json
+python/data/all_matches.json
+
+# ── Spring Boot ──────────────────────────────────────────────
+springboot/build/
+springboot/.gradle/
+springboot/out/
+springboot/*.log
+springboot/.idea/workspace.xml
+springboot/.idea/tasks.xml
+
+# ── Frontend ─────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+
+# ── OS / IDE ─────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.iml
+.vscode/
